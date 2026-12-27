@@ -1,4 +1,4 @@
-This is the master branch.
+This repository contains both master and feature-A changes.
 I am learning Git version control.
 Learning how to unstage files.
 Changes made on master branch
